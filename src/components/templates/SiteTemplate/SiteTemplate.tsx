@@ -1,5 +1,6 @@
 import { Link } from "@/components/atoms/Link";
 import { ScrollProgressBar } from "@/components/molecules/ScrollProgressBar";
+import { BackToTop } from "@/components/molecules/BackToTop";
 import { SiteFooter } from "@/components/organisms/SiteFooter";
 import { SiteHeader } from "@/components/organisms/SiteHeader";
 import { SmoothScrollProvider } from "@/components/organisms/SmoothScrollProvider";
@@ -31,6 +32,7 @@ export function SiteTemplate({
           Skip to content
         </Link>
         <ScrollProgressBar />
+        <BackToTop />
         <SiteHeader settings={settings} avatars={avatars} />
         <main id="content" className="flex-1">
           {children}
