@@ -1,4 +1,5 @@
 export { ChipList, type ChipListProps } from "./ChipList";
+export { BackToTop, type BackToTopProps } from "./BackToTop";
 export { DubaiClock, type DubaiClockProps } from "./DubaiClock";
 export { PhotoSlot, type PhotoSlotProps } from "./PhotoSlot";
 export { ProfileAvatar, type ProfileAvatarProps } from "./ProfileAvatar";
